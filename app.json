@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "РЎРјРµС‚С‡РёРє РїРѕС‚РѕР»РєРѕРІ",
+    "slug": "smetchik-potolkov",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "smetchik",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.example.smetchik",
+      "adaptiveIcon": { "backgroundColor": "#ffffff" }
+    },
+    "ios": { "bundleIdentifier": "com.example.smetchik" },
+    "plugins": ["expo-router", "expo-camera", "expo-image-picker"],
+    "experiments": { "typedRoutes": true }
+  }
+}
