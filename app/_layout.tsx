@@ -1,2 +1,0 @@
-import { Stack } from 'expo-router';
-export default function RootLayout() { return (<Stack><Stack.Screen name="index" options={{ title: 'РџСЂРѕРµРєС‚С‹' }} /><Stack.Screen name="check/[id]" options={{ title: 'РџСЂРѕРІРµСЂРєР° С„РѕС‚Рѕ' }} /><Stack.Screen name="estimate/[id]" options={{ title: 'РЎРјРµС‚Р°' }} /><Stack.Screen name="learning" options={{ title: 'РћР±РѕР·РЅР°С‡РµРЅРёСЏ' }} /></Stack>); }
